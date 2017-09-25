@@ -37,6 +37,7 @@ approve of high fat, low carb, mixed, etc.
 approve of high weight, low rep, low weight, mid range
 
 ------------------ users -----------------------------
+
 nutritionists:
 -meals
 -diet plan
