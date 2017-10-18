@@ -1,4 +1,4 @@
-
+![](https://www.lucidchart.com/publicSegments/view/a892683c-d0b7-41d6-9241-8fe6fffe32e2)
 Embed the UML diagram in your Design wiki page providing a description of your design
 
 Find my UML Diagram at the following link!
