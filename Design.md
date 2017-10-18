@@ -1,6 +1,12 @@
-![](https://www.lucidchart.com/publicSegments/view/a892683c-d0b7-41d6-9241-8fe6fffe32e2)
-Embed the UML diagram in your Design wiki page providing a description of your design
 
 Find my UML Diagram at the following link!
 
 <https://www.lucidchart.com/invitations/accept/3e688f20-bc52-4d6b-b0ce-555046125566>
+
+My UML document is broken into three parts: the Postable Objects section, the User Section, and the Navigation section. 
+
+The Postable Objects section represents my Domain Objects. These objects are what the User is able to create and post to the site. I have six types of Domain Objects which the user can create. All of these objects have the attributes of Type, Image, Name, Text, Author, Upvotes, and Downvotes. From there, objects are broken into the category of workouts or nutrition. Workouts have the attributes of Difficulty, and a List of the one-to-many relationships that each level of Domain Object is build on. The same idea goes for Nutritional Objects. Their main attributes are the List of lower-level Domain Objects that they are composed of.
+
+The User section of my UML diagram shows two general types of User: a UserWithAccount and an Anonymous User. The UserWithAccount has various attributes such as Rating, Posts, and Following, which will work towards building the functionality described in project1. Relatedly, they will have functions that allow them to post a new item, delete a posted item, rate posts, and send messages. The Anonymous User will have limited access to the functionality of the site, and will not be able to do any of the additional activities of the UserWithAccount. The Anonymous User will be restricted to only the ability to browse posts.
+
+The final section of my UML diagram is the Navigation portion. Users will initially access the system through the Login Page. From there, they have the option to either log in, create an account, or continue as an Anonymous User. If the User selects the option to Register for an account, they will be taking to the correspond page, will fill out their information, create an account, and be taken to their new Profile Page. Otherwise, they will simply login to their account to be taken to their Profile Page, or continue as an Anonymous User, in which case, they will be taken to a generic profile page. From the Profile Page, the User will be able to navigate to on of the four options of pages to browse posts on. They can select any of the Posts found on the page, read and review it, and vote on it. By selecting the Author's name on the post, they will be able to navigate to that person's Profile Page. From there, they will have the option of sending that person a message or following that person.
