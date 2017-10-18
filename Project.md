@@ -13,7 +13,7 @@ routines posted by Nutritionists and Athletes. Similarly, diet plans and meals p
 Certified Nutrition page, and search, review, and approve of diet plans posted by Trainers and Athletes. Athletes will be able 
 to post diets and workouts in the same way as Trainers and Nutritionists, but their plans will be kept off of the certified 
 information pages. Only athletes who have had their diets and workouts approved of by the professional users will be able to have 
-their posts listed on Certified Routines/ Certified pages. The application will include a scoring system that will allow all 
+their posts listed on Certified Routines/ Certified pages. Users will be able to navigate from the Pages displaying lists of Posts to view Individual posts in more detail. The application will include a scoring system that will allow all 
 users to search for and review each of the three roles, as well as the plans posted by them. Members will have a score that is
 calculated from the number of items posted, the ratings of those posts, and the personal ratings made by other users. Users with
 high scores will be awarded by placing their programs and comments closer to the top of threads. This meritocratic system will 
