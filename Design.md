@@ -1,13 +1,2 @@
-UML diagram that captures users, domain objects, and relations between users and domain objects
-
-Class diagram should include
----Cardinality
--Class(es) modeling user(s)
--Class(es) modeling domain object(s)
----At least one one to many relation
----At least one many to many relation
----A relation between users
----A relation between domain objects
--A relation between users and domain objects
-
+![](https://www.lucidchart.com/invitations/accept/3e688f20-bc52-4d6b-b0ce-555046125566)
 Embed the UML diagram in your Design wiki page providing a description of your design
