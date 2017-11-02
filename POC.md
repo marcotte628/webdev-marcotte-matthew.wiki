@@ -1,10 +1,15 @@
 The following links will bring you to the pages I created for project3:
 
 1.) https://webdev-marcotte-matthew.herokuapp.com/project/login
+
 2.) https://webdev-marcotte-matthew.herokuapp.com/project/user/:uid/gyms
+
 3.) https://webdev-marcotte-matthew.herokuapp.com/project/user/:uid/stores
+
 4.) https://webdev-marcotte-matthew.herokuapp.com/project/user/:uid/workouts/gen-workouts
+
 5.) https://webdev-marcotte-matthew.herokuapp.com/project/user/:uid/diets/gen-diets
+
 6.) https://webdev-marcotte-matthew.herokuapp.com/project/user/:uid/new-food
 
 Each of these pages deal with accessing the different objects I have decided to use for this project. 
