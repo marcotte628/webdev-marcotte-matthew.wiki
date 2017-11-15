@@ -15,6 +15,7 @@ In order to test User-to-domain Object relations:
   - follow or unfollow the item using the buttons on the details page (changes will be reflected on profile page)
 
 In order to test User-to-User relations:
+  
   Option 1:
   - navigate to Alice's profile at the following link:
   - https://webdev-marcotte-matthew.herokuapp.com/project/user/5a0cc40d65a38e00045ab182
