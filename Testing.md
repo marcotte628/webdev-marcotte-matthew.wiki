@@ -60,3 +60,11 @@ Visit the login page of my system at the following link:
 * By refreshing the page, you will see your changes reflected on the list of users
 
 11.) TO VIEW RELATIONSHIPS BETWEEN TWO DOMAIN OBJECTS:
+* Log into the system using any of the default users (alice, bob, charlie, or dan)
+* Select the plus sign to the right of the "Stores I Like" label to add a new store
+* Fill out the store information form as desired
+* Select the plus icon that corresponds to the food item you would like to add to the store
+* Select the "Add Store" button at the bottom of the page
+* Upon returning to the profile page, select the name of the store you just created
+* After being routed to the details page of the store you selected, you can view the food objects that are associated with that store
+* Select the name of any of the food items in order to view the details of that object
