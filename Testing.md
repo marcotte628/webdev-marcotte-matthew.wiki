@@ -24,12 +24,17 @@
 * By selecting the name of any of these objects, you can view the details of that object
 
 5.) To view all users related to the current user: 
-* 
+* Log into the system using any of the default users (alice, bob, charlie, or dan)
+* Upon arriving on this user's profile page, you may view the lists of users this account follows, as well as the list of users that follow this account
+* Select the name of any of these users in order to view that user's profile page
 
 6.) In order to inspect the relationships of a user to a domain object: 
 * By following the steps of (4), you can view the details of the objects associated with any given user
 * While on the details page of any given object, you have the option to "Follow" or "Unfollow" that object
 * Any changes made to the relationship between a user and an object will be reflected on that user's profile page
+* Select the Plus icon to above the list of followed domain object to create a new domain object
+* Fill out the fields at the given creation page and select the "Add" button at the bottom of the page
+* See the new item added to the list of object the user follows, as well as on the search page for items of that type
 
 7.) In order to be able to view all users as an Admin:
 * In order to access the functionality granted to an Admin, visit the login page and login using "admin" as the username and password
