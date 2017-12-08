@@ -1,5 +1,6 @@
 ## My Final Project can be tested by executing the following steps:
-* Visit the login page of my system at the following link: https://webdev-marcotte-matthew.herokuapp.com/project/login
+Visit the login page of my system at the following link: 
+* https://webdev-marcotte-matthew.herokuapp.com/project/login
 
 1.) In order to inspect the user to user relations of my project, do the following:
 * Log into the system using any of the default users (alice, bob, charlie, or dan)
